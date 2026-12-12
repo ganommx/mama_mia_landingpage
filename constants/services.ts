@@ -1286,6 +1286,7 @@ export const DRESSES: Dress[] = [
     imageUrl: "/images/dresses/100.webp",
     category: DressCategory.EVENING,
     isAvailable: true,
+    imageScale: 1.3,
   },
   {
     id: "101",
@@ -1320,6 +1321,7 @@ export const DRESSES: Dress[] = [
     imageUrl: "/images/dresses/103.webp",
     category: DressCategory.EVENING,
     isAvailable: true,
+    imageScale: 1.2,
   },
   {
     id: "104",
