@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/Button";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 import { FaWhatsapp } from "react-icons/fa";
 
-const FALLBACK_MAP_URL = "https://www.google.com/maps?q=Mexico&output=embed";
+const FALLBACK_MAP_URL = "https://www.google.com/maps?q=Mam%C3%A1+M%C3%ADa+Luxury+Dresses%2C+Zamora+de+Hidalgo%2C+Michoac%C3%A1n&output=embed";
 
 export const Contact = () => {
   const { generateWhatsAppLink } = useWhatsApp();
